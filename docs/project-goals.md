@@ -55,11 +55,11 @@ Success conditions:
 
 ## Priority constraint
 
-USER 2026-09-04: MUA is deferred until xmen2 is done
+2026-09-04: the user first deferred MUA until xmen2 is finished.
 
-USER 2026-09-04: MUA can be done too, since Xenia already has a dynarec
+2026-09-04: the user then cleared MUA for work, because Xenia already has a dynarec.
 
-USER 2026-09-04: MUA and Gears will likely share an x360port project; with Gears in scope, MUA belongs too
+2026-09-04: the user expects MUA and Gears to share one x360port project; with Gears in scope, MUA is not excluded.
 
 The later direction activates MUA's break-first Xbox 360 dynarec migration as a
 first-class `x360port` consumer alongside Gears. The earlier deferral remains
